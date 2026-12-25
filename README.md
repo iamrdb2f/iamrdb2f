@@ -1,23 +1,28 @@
-<h1 align="center">Hello and welcome!<br/>I am Roland.</h1>
-<p align="center"><strong>I am a professional software quality assurance and testing automation engineer.</strong></p>
+![QA & Test Automation · Java, Selenium, Jenkins](assets/qa-test-automation.png)
 
-## From test strategy to a defensible quality evidence
+# Roland Guissony
 
-I approach software quality as an end-to-end engineering discipline. This means working from requirements and risk analysis through test strategy, coverage design, implementation, execution, defect investigation, traceability, reporting, and test closure. 
+**QA and Test Automation Engineer · ISTQB CTFL · Switzerland**
 
-I am very attentive to details and focus on making quality decisions explicit and their outcomes verifiable. Within a team, I act as a **quality gatekeeper**: surfacing defects early, challenging risks, and supporting release decisions with reliable test evidence.
+At **Natixis CIB**, I designed and maintained **70+ test cases** for a trade finance platform using Java and Selenium WebDriver. Automating regression tests cut execution time by **about 75%**.
 
-My experience includes software testing in the **banking domain**, alongside a technical focus on **Java-based test automation**. I work with **Selenium WebDriver** for UI testing, **REST Assured** for API verification, and **TestNG** to structure automated execution.
+I’m looking for a **full-time QA and test automation internship in Switzerland** lasting **6 to 24 months**. [Contact me on LinkedIn](https://www.linkedin.com/in/iamrdb2f/).
 
-This leads to a consistent engineering objective and approach: **maintainable tests, meaningful assertions, reliable feedback, and evidence that other engineers can reproduce**.
+## Can a rejected request still change the data?
 
-## My current engineering priorities
+A country already exists in the database. Someone submits its name in uppercase with a different capital. The API returns `409 Conflict`. How do we know the original record is still intact?
 
-- **UI automation:** robust browser tests, reusable abstractions, test data, and relevant assertions.
-- **API and integration testing:** positive and negative scenarios, response validation, and cross-layer coverage.
-- **CI/CD quality feedback:** repeatable execution, pipeline integration, interpretable reports, and failure diagnosis.
-- **Test process management:** risk-based prioritisation, traceability, defect management, and completion criteria.
+[**Read the Java regression test**](https://github.com/iamrdb2f/iamrdb2f/blob/main/examples/country-api/CountryDuplicateTest.java) · [Run it locally](https://github.com/iamrdb2f/iamrdb2f/tree/main/examples/country-api) · [Inspect the API](https://github.com/iamrdb2f/REST-SOAP-WEBAPP/blob/e748ae0c690d4d004c5ee85b7bab6ebfbf28b723/server.js#L56-L90)
 
-Beyond delivery, I extend these methods into **vocational education**, helping others build not just tool proficiency, but sound testing judgment and lasting technical independence.
+## More examples
 
-*Parce que vous en êtes capable.*
+| Project | What to look for |
+| --- | --- |
+| [Eventia](https://github.com/iamrdb2f/event_manager-app/blob/master/eventia_db#L27-L33) | A composite key prevents duplicate registrations for the same event. The [Maven workflow](https://github.com/iamrdb2f/event_manager-app/blob/master/.github/workflows/maven.yml) defines the build and verification steps. |
+| [Business processes and QA](https://github.com/iamrdb2f/illustration-bpmn) | Process diagrams in French showing where to check business rules and how to trace a test back to a workflow. |
+
+## How I work
+
+I use **Selenium WebDriver** for browser tests, **REST Assured** for API checks and **TestNG** to organise test runs. I integrate automated checks into **Jenkins** and use **Jira and Xray** to link failures to requirements, test data and reproduction steps.
+
+At **La Fed** in Zürich, I designed a vocational training curriculum with more than 30 modules. I work in French and English and am learning German.
